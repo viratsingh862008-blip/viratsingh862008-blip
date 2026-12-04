@@ -1,59 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d">
-<title id="t">Aryan Singh — builder, developer and anime enthusiast</title>
-<desc id="d">A classic 1990s manga-inspired profile banner with an original anime-style character, ink lines, halftone texture and warm paper tones.</desc>
-<defs>
-  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.15" fill="#252525" opacity=".22"/></pattern>
-  <pattern id="fine" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#252525" stroke-width=".55" opacity=".16"/></pattern>
-  <clipPath id="portrait"><rect x="830" y="28" width="322" height="374" rx="5"/></clipPath>
-  <style>
-    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes ink{from{stroke-dashoffset:500;opacity:.2}to{stroke-dashoffset:0;opacity:1}}
-    @keyframes fade{from{opacity:0}to{opacity:1}}
-    .reveal{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
-    .line{stroke-dasharray:500;stroke-dashoffset:500;animation:ink 1.1s .5s ease-out forwards}
-    @media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
-  </style>
-</defs>
-<rect width="1200" height="430" rx="24" fill="#F3EBDD"/>
-<rect x="16" y="16" width="1168" height="398" rx="17" fill="none" stroke="#252525" stroke-width="1.5"/>
-<path d="M32 76H790M32 354H790" stroke="#252525" stroke-width="1" opacity=".18"/>
-<rect x="50" y="38" width="12" height="12" fill="#D94B35"/>
-<text x="76" y="50" fill="#55504A" font-family="monospace" font-size="15" letter-spacing="3">THE MAKER'S JOURNAL  /  VOL. 08</text>
-<g class="reveal" style="animation-delay:.18s">
-  <text x="50" y="190" fill="#171717" font-family="Georgia,serif" font-size="105" font-style="italic" letter-spacing="-5">Aryan Singh</text>
-  <path d="M55 207Q300 218 696 204" fill="none" stroke="#D94B35" stroke-width="5" stroke-linecap="round"/>
-</g>
-<g class="reveal" style="animation-delay:.55s">
-  <text x="56" y="258" fill="#3157F5" font-family="monospace" font-size="22" font-weight="700" letter-spacing="4">BUILDER  /  DEVELOPER</text>
-  <text x="56" y="304" fill="#292622" font-family="Arial,sans-serif" font-size="22">Building digital products, AI workflows</text>
-  <text x="56" y="334" fill="#292622" font-family="Arial,sans-serif" font-size="22">and brand experiences.</text>
-  <text x="56" y="386" fill="#D94B35" font-family="monospace" font-size="14" font-weight="700" letter-spacing="2">ANIME &amp; MANGA  /  CREATIVE TECHNOLOGY</text>
-</g>
-<g clip-path="url(#portrait)">
-  <rect x="830" y="28" width="322" height="374" fill="#E9D8C1"/>
-  <circle cx="1030" cy="164" r="112" fill="#D94B35"/>
-  <circle cx="1030" cy="164" r="112" fill="url(#dots)"/>
-  <path d="M830 310L1152 70M830 350L1152 110M830 390L1152 150M830 270L1152 30" stroke="#F3EBDD" stroke-width="15" opacity=".5"/>
-  <path d="M854 390Q880 285 961 274L1094 276Q1140 300 1154 390Z" fill="#263A55" stroke="#171717" stroke-width="5"/>
-  <path d="M946 280L991 337L1037 280L1062 390H916Z" fill="#F3EBDD" stroke="#171717" stroke-width="4"/>
-  <path d="M963 244L961 291L1000 329L1038 289L1034 239Z" fill="#E8B98F" stroke="#171717" stroke-width="4"/>
-  <path d="M923 156Q922 92 1000 88Q1080 92 1080 170L1064 235Q1047 275 1001 279Q955 273 936 232Z" fill="#E8B98F" stroke="#171717" stroke-width="5"/>
-  <path d="M925 169Q900 123 928 86L955 102L961 62L991 88L1017 55L1033 91L1070 75L1067 112L1092 123L1078 174L1061 145L1042 121L1021 144L1004 113L982 145L961 125L947 165Z" fill="#20232A" stroke="#171717" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M945 185Q963 170 981 185M1020 185Q1041 169 1058 183" fill="none" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
-  <path d="M950 193Q963 206 980 194M1022 194Q1038 206 1053 193" fill="none" stroke="#3157F5" stroke-width="5" stroke-linecap="round"/>
-  <path d="M999 194L994 218L1005 220" fill="none" stroke="#9B684D" stroke-width="3" stroke-linecap="round"/>
-  <path d="M982 241Q1001 251 1020 239" fill="none" stroke="#9B4F48" stroke-width="3" stroke-linecap="round"/>
-  <path d="M920 304L963 284L1000 331L1038 284L1080 305" fill="none" stroke="#171717" stroke-width="4"/>
-  <path d="M864 72L900 72M864 84L888 84M1100 340L1132 340M1110 352L1132 352" stroke="#171717" stroke-width="2"/>
-  <path d="M858 119l9-12 9 12-9 12zM1110 220l8-10 8 10-8 10z" fill="#F3EBDD" stroke="#171717" stroke-width="2"/>
-</g>
-<rect x="830" y="28" width="322" height="374" rx="5" fill="none" stroke="#171717" stroke-width="3"/>
-<text x="848" y="57" fill="#171717" font-family="monospace" font-size="11" letter-spacing="2">FIG. 01 — THE BUILDER</text>
-<g fill="#D94B35">
-  <path d="M786 112q-9-10-18 0q9 10 18 0q9-10 18 0q-9 10-18 0z"/>
-  <path d="M750 295q-8-9-16 0q8 9 16 0q8-9 16 0q-8 9-16 0z"/>
-  <path d="M1165 92q-7-8-14 0q7 8 14 0q7-8 14 0q-7 8-14 0z"/>
-</g>
-<text x="1150" y="390" text-anchor="end" fill="#F3EBDD" font-family="monospace" font-size="10" letter-spacing="2">BETTIAH / INDIA</text>
-<text x="50" y="410" fill="#777066" font-family="monospace" font-size="10" letter-spacing="2">PAPER · INK · STORY · CODE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t d"><title id="t">Aryan Singh — Web Developer</title><desc id="d">Animated typographic introduction: name appears first, followed by role and focus.</desc><style>@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes print{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}</style><rect width="1200" height="430" rx="26" fill="#F4F4F1"/>
+    <rect x="54" y="46" width="11" height="11" rx="3" fill="#3157F5"/>
+    <text x="82" y="58" fill="#74747A" font-family="monospace" font-size="17" letter-spacing="2">INTRODUCING</text>
+    <text x="56" y="205" fill="#111111" font-family="Georgia,serif" font-size="132" font-style="italic" opacity="0" style="animation:rise .85s .25s cubic-bezier(.2,.8,.2,1) forwards">Aryan Singh</text>
+    <text x="62" y="270" fill="#3157F5" font-family="monospace" font-size="25" font-weight="700" letter-spacing="5" opacity="0" style="animation:rise .65s 1.05s cubic-bezier(.2,.8,.2,1) forwards">WEB DEVELOPER</text>
+    <text x="62" y="326" fill="#393939" font-family="Arial,sans-serif" font-size="25" opacity="0" style="animation:rise .65s 1.55s cubic-bezier(.2,.8,.2,1) forwards">Building digital products, AI workflows &amp; brand experiences.</text>
+    <text x="62" y="385" fill="#111111" font-family="monospace" font-size="17" opacity="0" style="animation:fade .6s 2.05s forwards">webteaconnect.vercel.app  ↗</text>
+    <text x="1148" y="405" text-anchor="end" fill="#74747A" font-family="monospace" font-size="12" letter-spacing="2" opacity="0" style="animation:fade .6s 2.25s forwards">BETTIAH / BIHAR / INDIA</text></svg>
